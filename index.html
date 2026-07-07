@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="ByteVie Music AI is an AI-powered music learning platform for piano, guitar, voice, drums, violin, theory, ear training, songwriting, and production."
+    />
+    <meta name="theme-color" content="#0057d9" />
+    <title>ByteVie Music AI</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=6" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <a class="brand" href="#coach" aria-label="ByteVie Music AI home">
+          <span class="brand-mark">BV</span>
+          <span>
+            <strong>ByteVie</strong>
+            <small>Music AI</small>
+          </span>
+        </a>
+
+        <nav class="nav-list">
+          <a href="#coach" class="nav-link is-active" data-nav-link>Coach</a>
+          <a href="#features" class="nav-link" data-nav-link>Features</a>
+          <a href="#paths" class="nav-link" data-nav-link>Paths</a>
+          <a href="#practice" class="nav-link" data-nav-link>Practice</a>
+          <a href="#studio" class="nav-link" data-nav-link>Studio</a>
+          <a href="#community" class="nav-link" data-nav-link>Community</a>
+          <a href="#pricing" class="nav-link" data-nav-link>Pricing</a>
+          <a href="#teacher" class="nav-link" data-nav-link>Teacher</a>
+        </nav>
+
+        <div class="sidebar-panel">
+          <span class="status-dot"></span>
+          <div>
+            <strong>AI Master Coach</strong>
+            <small>Ready for voice, theory, and song help</small>
+          </div>
+        </div>
+      </aside>
+
+      <main>
+        <header class="topbar">
+          <button class="icon-button menu-button" type="button" data-menu aria-label="Open navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="search-wrap">
+            <label class="sr-only" for="global-search">Search lessons, songs, and skills</label>
+            <input id="global-search" type="search" placeholder="Search piano chords, pitch drills, gospel songs..." />
+          </div>
+          <button class="chip-button" type="button" data-theme-toggle>Dark Mode</button>
+          <button class="primary-action" type="button" data-start-practice>Start Practice</button>
+        </header>
+
+        <section id="coach" class="screen coach-grid">
+          <div class="coach-panel">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">24/7 personal teacher</span>
+                <h1>Learn, practice, and improve with ByteVie Music AI.</h1>
+              </div>
+              <span class="live-pill">Live AI</span>
+            </div>
+            <p>
+              Ask for simple explanations, get instrument-specific drills, analyze songs, and receive coaching that adapts to your level.
+            </p>
+
+            <form class="prompt-box" data-ai-form>
+              <label class="sr-only" for="ai-question">Ask the AI music teacher</label>
+              <textarea
+                id="ai-question"
+                rows="4"
+                placeholder="Ask: Teach me C major on piano, explain 6/8 rhythm, or coach my worship vocal warmup..."
+              ></textarea>
+              <div class="prompt-actions">
+                <select id="skill-select" aria-label="Choose learning focus">
+                  <option>Piano</option>
+                  <option>Guitar</option>
+                  <option>Voice</option>
+                  <option>Drums</option>
+                  <option>Violin</option>
+                  <option>Music Theory</option>
+                  <option>Production</option>
+                </select>
+                <button type="submit" class="primary-action">Ask Coach</button>
+              </div>
+            </form>
+
+            <div class="coach-response" aria-live="polite" data-ai-response>
+              <strong>Try asking for a lesson plan.</strong>
+              <p>Your coach will answer simply, then suggest one exercise and one measurable goal.</p>
+            </div>
+          </div>
+
+          <div class="visual-panel">
+            <img src="assets/bytevie-studio.png?v=6" alt="ByteVie Music AI practice studio with piano, guitar, microphone, and lesson dashboard" />
+            <div class="floating-metric metric-a">
+              <strong>92%</strong>
+              <span>Pitch accuracy</span>
+            </div>
+            <div class="floating-metric metric-b">
+              <strong>14 day</strong>
+              <span>Practice streak</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen dashboard-band" aria-label="Progress dashboard">
+          <div class="stat-card">
+            <span>Hours practiced</span>
+            <strong>38.5</strong>
+            <small>+4.2 this week</small>
+          </div>
+          <div class="stat-card">
+            <span>Lessons completed</span>
+            <strong>64</strong>
+            <small>8 certificates unlocked</small>
+          </div>
+          <div class="stat-card">
+            <span>Weak area</span>
+            <strong>Rhythm</strong>
+            <small>Next drill: syncopation</small>
+          </div>
+          <div class="stat-card">
+            <span>Level</span>
+            <strong>12</strong>
+            <small>2,840 XP</small>
+          </div>
+        </section>
+
+        <section id="features" class="screen features-section">
+          <div class="feature-heading">
+            <span class="feature-kicker">Powered by advanced AI</span>
+            <h2>Everything you need to master music.</h2>
+            <p>Six connected modules work together so every feature opens a real coach, practice, theory, or creation workflow.</p>
+          </div>
+
+          <div class="feature-grid" aria-label="ByteVie Music AI features">
+            <article class="feature-card feature-blue">
+              <span class="feature-icon">AI</span>
+              <h3>AI Music Teacher</h3>
+              <p>Ask how to play C Major, learn a song, or get a clear explanation with a measurable exercise.</p>
+              <button type="button" data-feature-action="teacher">Explore feature &rarr;</button>
+            </article>
+
+            <article class="feature-card feature-green">
+              <span class="feature-icon">VC</span>
+              <h3>AI Voice Coach</h3>
+              <p>Get coaching for pitch, breath support, tone, vibrato, range, timing, and pronunciation.</p>
+              <button type="button" data-feature-action="voice">Explore feature &rarr;</button>
+            </article>
+
+            <article class="feature-card feature-amber">
+              <span class="feature-icon">PT</span>
+              <h3>Real-Time Pitch Detection</h3>
+              <p>See flat, sharp, or centered notes in the live practice board and correct them immediately.</p>
+              <button type="button" data-feature-action="pitch">Explore feature &rarr;</button>
+            </article>
+
+            <article class="feature-card feature-violet">
+              <span class="feature-icon">TH</span>
+              <h3>AI Music Theory Tutor</h3>
+              <p>Study notes, chords, scales, harmony, intervals, rhythm, and time signatures with simple explanations.</p>
+              <button type="button" data-feature-action="theory">Explore feature &rarr;</button>
+            </article>
+
+            <article class="feature-card feature-rose">
+              <span class="feature-icon">PC</span>
+              <h3>AI Practice Companion</h3>
+              <p>Build daily lessons, track weak areas, and generate the next focused drill from your progress.</p>
+              <button type="button" data-feature-action="practice">Explore feature &rarr;</button>
+            </article>
+
+            <article class="feature-card feature-mint">
+              <span class="feature-icon">SG</span>
+              <h3>AI Song Generator</h3>
+              <p>Create melodies, chords, lyrics, and backing-track ideas in gospel, Afrobeat, pop, jazz, and more.</p>
+              <button type="button" data-feature-action="song">Explore feature &rarr;</button>
+            </article>
+          </div>
+        </section>
+
+        <section id="paths" class="screen">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Learning paths</span>
+              <h2>Choose an instrument. ByteVie builds the next lesson.</h2>
+            </div>
+            <div class="segmented" role="tablist" aria-label="Skill level">
+              <button class="is-selected" type="button" data-level="Beginner">Beginner</button>
+              <button type="button" data-level="Intermediate">Intermediate</button>
+              <button type="button" data-level="Advanced">Advanced</button>
+            </div>
+          </div>
+          <div class="path-grid" data-path-grid></div>
+        </section>
+
+        <section id="practice" class="screen practice-layout">
+          <div>
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">AI practice mode</span>
+                <h2>Listen, detect, correct.</h2>
+              </div>
+              <button class="chip-button" type="button" data-mic-toggle>Enable Mic</button>
+            </div>
+            <div class="practice-board">
+              <div class="pitch-meter" aria-label="Pitch accuracy meter">
+                <span data-pitch-bar></span>
+              </div>
+              <div class="note-readout">
+                <strong data-note>--</strong>
+                <span data-cents>Microphone standby</span>
+              </div>
+              <div class="keyboard" aria-label="Interactive keyboard" data-keyboard></div>
+            </div>
+          </div>
+
+          <div class="correction-panel">
+            <h3>Live coaching</h3>
+            <ul data-corrections>
+              <li><span></span> Keep wrists relaxed before playing scales.</li>
+              <li><span></span> Clap the rhythm before adding melody.</li>
+              <li><span></span> Sing with steady breath before increasing volume.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="studio" class="screen tool-grid">
+          <article class="tool-panel">
+            <span class="eyebrow">Song breakdown</span>
+            <h2>Paste a song. Get chords, key, rhythm, and difficulty.</h2>
+            <textarea data-song-input rows="5" placeholder="Paste lyrics, chord chart, or a song idea..."></textarea>
+            <button class="primary-action" type="button" data-breakdown>Analyze Song</button>
+            <div class="result-box" data-song-result>Analysis appears here.</div>
+          </article>
+
+          <article class="tool-panel">
+            <span class="eyebrow">Song generator</span>
+            <h2>Create a practice-ready idea.</h2>
+            <div class="generator-controls">
+              <select data-style>
+                <option>Gospel</option>
+                <option>Afrobeat</option>
+                <option>Pop</option>
+                <option>Jazz</option>
+                <option>Classical</option>
+                <option>R&B</option>
+                <option>Country</option>
+                <option>Hip Hop</option>
+              </select>
+              <select data-mood>
+                <option>Hopeful</option>
+                <option>Energetic</option>
+                <option>Reflective</option>
+                <option>Celebratory</option>
+              </select>
+            </div>
+            <button class="primary-action" type="button" data-generate>Generate</button>
+            <div class="result-box" data-generate-result>Choose a style and generate a melody, chords, and lyric hook.</div>
+          </article>
+        </section>
+
+        <section id="community" class="screen community-grid">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Community and live learning</span>
+              <h2>Groups, challenges, leaderboards, and live rooms.</h2>
+            </div>
+          </div>
+          <article>
+            <strong>Choir Harmony Lab</strong>
+            <span>Live room starts in 18 min</span>
+            <button type="button" data-community-action="choir">Join</button>
+          </article>
+          <article>
+            <strong>30-Day Piano Chords</strong>
+            <span>4,209 learners competing</span>
+            <button type="button" data-community-action="challenge">View</button>
+          </article>
+          <article>
+            <strong>Teacher Q&A</strong>
+            <span>AI assistant summarizes every session</span>
+            <button type="button" data-community-action="teacher">Schedule</button>
+          </article>
+        </section>
+
+        <section id="pricing" class="screen pricing-section">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Plans</span>
+              <h2>Start free, then grow into the coach you need.</h2>
+            </div>
+          </div>
+
+          <div class="pricing-grid" aria-label="ByteVie Music AI pricing plans">
+            <article class="pricing-card">
+              <div class="plan-header">
+                <span class="plan-name">Free</span>
+                <p>Start your musical journey today</p>
+              </div>
+              <div class="price-row">
+                <strong>$0</strong>
+                <span>Forever free</span>
+              </div>
+              <ul class="feature-list">
+                <li class="is-included"><span>&check;</span>5 lessons per month</li>
+                <li class="is-included"><span>&check;</span>Basic AI Music Teacher</li>
+                <li class="is-included"><span>&check;</span>Piano &amp; Guitar basics</li>
+                <li class="is-included"><span>&check;</span>Music theory intro</li>
+                <li class="is-included"><span>&check;</span>Progress tracking</li>
+                <li class="is-included"><span>&check;</span>Mobile app access</li>
+                <li class="is-muted"><span>&ndash;</span>Voice AI coaching</li>
+                <li class="is-muted"><span>&ndash;</span>Unlimited lessons</li>
+                <li class="is-muted"><span>&ndash;</span>Certificates</li>
+                <li class="is-muted"><span>&ndash;</span>Offline mode</li>
+              </ul>
+              <button class="plan-button secondary-plan" type="button">Start Free &rarr;</button>
+            </article>
+
+            <article class="pricing-card featured-plan">
+              <span class="popular-badge">Most Popular</span>
+              <div class="plan-header">
+                <span class="plan-name">Pro</span>
+                <p>For serious learners ready to grow fast</p>
+              </div>
+              <div class="price-row">
+                <strong>$19</strong>
+                <span>/month</span>
+              </div>
+              <ul class="feature-list">
+                <li class="is-included"><span>&check;</span>Unlimited lessons</li>
+                <li class="is-included"><span>&check;</span>All AI features</li>
+                <li class="is-included"><span>&check;</span>All 6 instruments</li>
+                <li class="is-included"><span>&check;</span>AI Voice Coach</li>
+                <li class="is-included"><span>&check;</span>Real-time pitch detection</li>
+                <li class="is-included"><span>&check;</span>Personalized daily plans</li>
+                <li class="is-included"><span>&check;</span>Progress certificates</li>
+                <li class="is-included"><span>&check;</span>Offline downloads</li>
+                <li class="is-included"><span>&check;</span>Priority support</li>
+              </ul>
+              <button class="plan-button primary-plan" type="button">Start Pro Trial &rarr;</button>
+            </article>
+
+            <article class="pricing-card">
+              <div class="plan-header">
+                <span class="plan-name">Master</span>
+                <p>Professional-grade music education</p>
+              </div>
+              <div class="price-row">
+                <strong>$39</strong>
+                <span>/month</span>
+              </div>
+              <ul class="feature-list">
+                <li class="is-included"><span>&check;</span>Everything in Pro</li>
+                <li class="is-included"><span>&check;</span>Live masterclasses</li>
+                <li class="is-included"><span>&check;</span>Teacher 1-on-1 sessions</li>
+                <li class="is-included"><span>&check;</span>AI composition tools</li>
+                <li class="is-included"><span>&check;</span>Music production courses</li>
+                <li class="is-included"><span>&check;</span>Song library (10K+ songs)</li>
+                <li class="is-included"><span>&check;</span>Custom certificates</li>
+                <li class="is-included"><span>&check;</span>API access</li>
+                <li class="is-included"><span>&check;</span>Dedicated coach</li>
+              </ul>
+              <button class="plan-button secondary-plan" type="button">Go Master &rarr;</button>
+            </article>
+          </div>
+        </section>
+
+        <section id="teacher" class="screen admin-layout">
+          <article class="wide-panel">
+            <span class="eyebrow">Teacher dashboard</span>
+            <h2>Upload lessons, grade students, schedule classes, and issue certificates.</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Student</th>
+                    <th>Focus</th>
+                    <th>Progress</th>
+                    <th>Next action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Ada M.</td>
+                    <td>Voice range</td>
+                    <td>78%</td>
+                    <td>Assign breath drill</td>
+                  </tr>
+                  <tr>
+                    <td>Noah K.</td>
+                    <td>Guitar chords</td>
+                    <td>64%</td>
+                    <td>Review transitions</td>
+                  </tr>
+                  <tr>
+                    <td>Maya O.</td>
+                    <td>Music theory</td>
+                    <td>91%</td>
+                    <td>Issue certificate</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+          <article class="billing-panel">
+            <span class="eyebrow">Premium</span>
+            <h2>Master Coach</h2>
+            <p>Unlimited AI lessons, voice analysis, certificates, song library, downloads, and offline-ready lessons.</p>
+            <div class="payment-list">
+              <span>Stripe</span>
+              <span>M-Pesa</span>
+              <span>PayPal</span>
+              <span>Apple Pay</span>
+              <span>Google Pay</span>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js?v=6" defer></script>
+  </body>
+</html>

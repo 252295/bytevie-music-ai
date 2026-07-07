@@ -1,0 +1,21 @@
+{
+  "name": "ByteVie Music AI",
+  "short_name": "ByteVie AI",
+  "description": "AI-powered music education for instruments, voice, theory, practice, songwriting, and production.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0057d9",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
