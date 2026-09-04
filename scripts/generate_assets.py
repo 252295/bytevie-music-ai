@@ -36,13 +36,13 @@ def make_studio():
         b = int(252 * (1 - blend) + 248 * blend)
         draw.line([(0, y), (w, y)], fill=(r, g, b))
 
-    draw.ellipse((820, -140, 1530, 520), fill="#d7f7ed")
-    draw.ellipse((-190, 570, 430, 1320), fill="#dbeafe")
-    draw.rectangle((0, 835, w, h), fill="#e8eef6")
+    draw.ellipse((820, -140, 1530, 520), fill="#f3d8ff")
+    draw.ellipse((-190, 570, 430, 1320), fill="#ffe0f1")
+    draw.rectangle((0, 835, w, h), fill="#efe3ff")
 
     rounded(draw, (144, 102, 1245, 820), 34, "#ffffff", "#d9e5f2", 4)
     rounded(draw, (205, 162, 690, 512), 24, "#111827")
-    for i, color in enumerate(["#0057d9", "#00c897", "#ffc857", "#f8fafc"]):
+    for i, color in enumerate(["#ff2d95", "#8a2be2", "#00e5ff", "#ffd166"]):
         draw.arc((250 + i * 26, 210 + i * 16, 610 - i * 26, 570 - i * 16), 204, 336, fill=color, width=9)
     draw.text((245, 592), "Live pitch coach", fill="#111827", font=font(34, True))
     draw.text((245, 642), "C major scale - 92% accuracy", fill="#64748b", font=font(24))
@@ -52,7 +52,7 @@ def make_studio():
     plan = ["Piano: chord inversions", "Voice: breath control", "Theory: intervals quiz"]
     for idx, item in enumerate(plan):
         y = 270 + idx * 44
-        draw.ellipse((795, y + 6, 815, y + 26), fill=["#0057d9", "#00c897", "#ffc857"][idx])
+        draw.ellipse((795, y + 6, 815, y + 26), fill=["#ff2d95", "#8a2be2", "#00e5ff"][idx])
         draw.text((832, y), item, fill="#334155", font=font(24))
 
     rounded(draw, (750, 430, 1168, 735), 24, "#f0fdf4", "#cdeedd", 3)
@@ -70,17 +70,17 @@ def make_studio():
         x = 220 + i * key_w - 17
         rounded(draw, (x, 882, x + 34, 952), 4, "#111827")
 
-    draw.line((1010, 820, 1160, 1010), fill="#8b5cf6", width=18)
-    draw.line((1125, 798, 1192, 874), fill="#0057d9", width=22)
-    draw.ellipse((1100, 735, 1205, 830), fill="#ffc857", outline="#111827", width=5)
-    draw.rectangle((1144, 812, 1173, 1015), fill="#8b5cf6")
+    draw.line((1010, 820, 1160, 1010), fill="#8a2be2", width=18)
+    draw.line((1125, 798, 1192, 874), fill="#00e5ff", width=22)
+    draw.ellipse((1100, 735, 1205, 830), fill="#ffd166", outline="#111827", width=5)
+    draw.rectangle((1144, 812, 1173, 1015), fill="#8a2be2")
 
-    draw.ellipse((156, 720, 300, 864), fill="#00c897", outline="#111827", width=5)
+    draw.ellipse((156, 720, 300, 864), fill="#00e5ff", outline="#111827", width=5)
     draw.rectangle((217, 545, 239, 752), fill="#111827")
-    draw.ellipse((180, 500, 276, 578), fill="#0057d9", outline="#111827", width=5)
+    draw.ellipse((180, 500, 276, 578), fill="#ff2d95", outline="#111827", width=5)
     draw.line((228, 578, 228, 720), fill="#f8fafc", width=3)
 
-    rounded(draw, (94, 54, 430, 134), 16, "#0057d9")
+    rounded(draw, (94, 54, 430, 134), 16, "#ff2d95")
     draw.text((122, 77), "ByteVie Music AI", fill="#ffffff", font=font(27, True))
 
     img = img.filter(ImageFilter.UnsharpMask(radius=1.2, percent=110, threshold=3))
@@ -88,13 +88,13 @@ def make_studio():
 
 
 def make_icon(size):
-    img = Image.new("RGB", (size, size), "#0057d9")
+    img = Image.new("RGB", (size, size), "#ff2d95")
     draw = ImageDraw.Draw(img)
     margin = size * 0.12
     rounded(draw, (margin, margin, size - margin, size - margin), int(size * 0.12), "#ffffff")
-    draw.text((size * 0.25, size * 0.29), "BV", fill="#0057d9", font=font(int(size * 0.2), True))
-    draw.arc((size * 0.25, size * 0.42, size * 0.76, size * 0.76), 200, 340, fill="#00c897", width=max(6, int(size * 0.035)))
-    draw.ellipse((size * 0.66, size * 0.58, size * 0.76, size * 0.68), fill="#ffc857")
+    draw.text((size * 0.25, size * 0.29), "BV", fill="#ff2d95", font=font(int(size * 0.2), True))
+    draw.arc((size * 0.25, size * 0.42, size * 0.76, size * 0.76), 200, 340, fill="#8a2be2", width=max(6, int(size * 0.035)))
+    draw.ellipse((size * 0.66, size * 0.58, size * 0.76, size * 0.68), fill="#00e5ff")
     img.save(ASSETS / f"icon-{size}.png")
 
 
